@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dark-theme">
+    <div class="header-background"></div>
+
+    <main class="container">
+      <header>
+        <h1>TODO</h1>
+        <button id="theme-toggle">
+          <img src="./images/icon-sun.svg" alt="Theme Icon" id="theme-icon" />
+        </button>
+      </header>
+
+      <div class="input-container">
+        <div class="circle"></div>
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Create a new todo..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="todo-card">
+        <ul id="todo-list"></ul>
+
+        <div class="todo-footer">
+          <span id="items-left">0 items left</span>
+          <div class="filters desktop-filters">
+            <span class="filter active" data-filter="all">All</span>
+            <span class="filter" data-filter="active">Active</span>
+            <span class="filter" data-filter="completed">Completed</span>
+          </div>
+          <span id="clear-completed">Clear Completed</span>
+        </div>
+      </div>
+
+      <div class="mobile-filters">
+        <span class="filter active" data-filter="all">All</span>
+        <span class="filter" data-filter="active">Active</span>
+        <span class="filter" data-filter="completed">Completed</span>
+      </div>
+
+      <p class="drag-text">Drag and drop to reorder list</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
